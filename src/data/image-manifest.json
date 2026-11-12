@@ -1,0 +1,158 @@
+{
+  "products/hab-rose": {
+    "width": 1136,
+    "height": 1408,
+    "widths": [
+      480,
+      960,
+      1136
+    ],
+    "lqip": "data:image/webp;base64,UklGRngAAABXRUJQVlA4IGwAAADQBACdASoYAB4APtFYok2oJSMiN+gBABoJYwDCgC1imtUzb0CVWPqO1CFGsvrKAAD+8eBPmq66DYA6QSEzy+vFudFE/DNUvA5Lff2/eyz6WRbx7BbCao4+NR5f8Gbepnr+yboSCHD8g/y3gAA="
+  },
+  "products/hab-neem": {
+    "width": 1136,
+    "height": 1408,
+    "widths": [
+      480,
+      960,
+      1136
+    ],
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAADwBACdASoYAB4APtFYok2oJSMiN+gBABoJYwCuHDJQq28A5Nl1Wp8RieKG55t07cAA/u1afpMLKijDZSY5CtQ0bkJ6sI/60mefUiqchec5WbVGW/NXQSSsl5QjYjO3lRbGsLK52/RwfAAA"
+  },
+  "campaign/hab-campaign": {
+    "width": 1680,
+    "height": 944,
+    "widths": [
+      480,
+      960,
+      1440,
+      1680
+    ],
+    "lqip": "data:image/webp;base64,UklGRloAAABXRUJQVlA4IE4AAADwAwCdASoYAA0APu1yrU+pp6QiMAgBMB2JYwCw7CHfjaaotBUrQS/QAP5S2vmqS1GLDraKNwuT9IzzToEDTiF4APpvE+Qv3m2xuAkYAAA="
+  },
+  "campaign/hab-campaign-portrait": {
+    "width": 760,
+    "height": 944,
+    "widths": [
+      480,
+      760
+    ],
+    "lqip": "data:image/webp;base64,UklGRogAAABXRUJQVlA4IHwAAAAwBQCdASoYAB4APt1epU2opaOiN/qoARAbiWMAAFu0HzzcG3tM3J+C772rWIpf4/T2AAD+1qt9czlYl0AQB91I5afuT9Mi8nsbSx/ws+NauMMbukg3lULcDVBjcJIofQ3Ewd1ODEfOE1D3JOX/LZGvibE3NhUI+cRw6cAA"
+  },
+  "ingredients/rose-macro": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      960,
+      1440,
+      1536
+    ],
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABQBACdASoYABAAPu1iqk4ppaQiMAgBMB2JZgCdMoADVTPU2ZkZ5Baa6XTsAOJs8N70lNgMQCYA5xaVjp8TBiGsy6BjJvls3my1AZislZXoz5PO2RbAU29e3XrP9mcx3HytarFD/7BwAAAA"
+  },
+  "ingredients/neem-macro": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      960,
+      1440,
+      1536
+    ],
+    "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAAAwBACdASoYABAAPu1mqk4ppaOiMAgBMB2JZAC1CExCmSeqhX+RIb9xSAAA+ftVPn1bHHBpv4j/dotRXjTpOICgkhjEs9me4mNfoq5SNGt7SmSiKg0dUmoSQoOYhkS+4EBAAA=="
+  },
+  "ingredients/rose-composition": {
+    "width": 1136,
+    "height": 1408,
+    "widths": [
+      480,
+      960,
+      1136
+    ],
+    "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAAAQBgCdASoYAB4APu1kpE2ppaMiMBgMATAdiWQArAAM6fa2ENP0S8q+bExZwHqUU2un9YWE+UuYe4AA/scheqDWksUYRDKFPY9ZTF2iOQ1ZO6fxrw2RvO6KmHlvKqmxkXZ+li+qMKqaiYu1gy0gBKJfMluUUeg1o7Aqfi0VrnEx/liNmg96PPTdTDFSNKsDTgoB5t8QAAA="
+  },
+  "ingredients/neem-composition": {
+    "width": 1136,
+    "height": 1408,
+    "widths": [
+      480,
+      960,
+      1136
+    ],
+    "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACwBACdASoYAB4APu1mq06ppaOiKA1RMB2JQBhQAej9FE757XkfhoIi965bu5oAAPP8CXA9syUKtGWhMUmIshouf31pGrr9aM5hgk3fMhRqD24K+R6AdsnelKOAudLk+PWCsvmhcZ7ENz7Mk+Nf1cFQvU9VGYOcFlVcfmYAAAA="
+  },
+  "textures/soap-texture": {
+    "width": 1264,
+    "height": 1264,
+    "widths": [
+      480,
+      960,
+      1264
+    ],
+    "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAACwBACdASoYABgAPu1qrVEppaQiqAqpMB2JYgCdAA89240oU7ErYzfr3lltDMmgAPycN60xDr+VZGt4egfZleUBn61ZajIvbOMkqXMG3yVYCZtgwJ8p7NUGd4UCDrFq7GkBo34wQegtCxjA+LwCDwbvveTBb520q94AAA=="
+  },
+  "making/melt": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      960,
+      1440,
+      1536
+    ],
+    "lqip": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAACwAwCdASoYABAAPu1iqk4ppaQiMAgBMB2JQBOgAfJFaWvcGvyYAAD8zeD/oCYhzNeTmigEY6Cpk/oV3NOxGM/4Ie9aI8UQPDOy33PUt10shl3KTAaUrBIdH2ekNDtQAAA="
+  },
+  "making/pour": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      960,
+      1440,
+      1536
+    ],
+    "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAADQAwCdASoYABAAPu1iqk4ppaQiMAgBMB2JYwCw7Bo2IotrE8FEK2AA/scSoCpIhWOuyUzi4f/VpCPKN8IRhrc1FFH/J38pwHxsUa+SQCnNJz7aKL7mlCgkMQAAAA=="
+  },
+  "making/inclusions": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      960,
+      1440,
+      1536
+    ],
+    "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAADwAwCdASoYABAAPu1iqk4ppaQiMAgBMB2JQBOgApjmTmhrVEdX09uQAP4dW58k52Ou2CTbFh4SqEpmSqPLSIQcp49XnswAtbtpr44WqfS5XvGX7YNA9Qv1OyX4AxwCD7IAAA=="
+  },
+  "making/finished": {
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      960,
+      1440,
+      1536
+    ],
+    "lqip": "data:image/webp;base64,UklGRnIAAABXRUJQVlA4IGYAAABwBACdASoYABAAPu1iqU2ppaOiMAgBMB2JZgCdMoR3ACHsJpm6QZjJZIRWsADKCnjOmTZp0gqPWmatIDXLH+blnxxFDKDS/dBiQUt3/x6B3E85y3tGsXlXcjV89zRujUuNb/QeAAA="
+  },
+  "backgrounds/botanical": {
+    "width": 1680,
+    "height": 944,
+    "widths": [
+      480,
+      960,
+      1440,
+      1680
+    ],
+    "lqip": "data:image/webp;base64,UklGRkoAAABXRUJQVlA4ID4AAABQAwCdASoYAA0APu1orU2ppqSpMAgBMB2JZQC06HE0kUaagAD+9uCgHX+t3jCaSc4tQWKQdhjdaruhMjfgAA=="
+  },
+  "textures/neem-bar-detail": {
+    "width": 520,
+    "height": 370,
+    "widths": [
+      480,
+      520
+    ],
+    "lqip": "data:image/webp;base64,UklGRnYAAABXRUJQVlA4IGoAAABwBACdASoYABEAPu1qq1EppaOiqAqpMB2JQBdmarg1P16NZZPmLGHWBfzYAAD+X8qiME50epOnOH1rv7D75LXqnqWG4SebvRLWLI1efNbhAIBKbM2gVhv5jDgAWyzoDjjVwDpO8RO4AAAA"
+  }
+}

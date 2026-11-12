@@ -1,0 +1,74 @@
+/*
+ * HAB design tokens — single source of truth.
+ * Contrast (WCAG): ink/paper 15.1 · ink-soft/paper 5.5 · rose-ink/paper 5.8 · neem-ink/paper 7.0 · paper/neem-deep 10.8
+ */
+:root {
+  /* Colour — base */
+  --paper: #f6f1e9;
+  --cream: #ede4d6;
+  --ink: #1f1c1a;
+  --ink-soft: #6b5f57;
+  --earth: #3b2a22;
+  --hairline: rgb(31 28 26 / 0.12);
+
+  /* Colour — Rose world */
+  --rose-ink: #8e4b45;
+  --rose-blush: #f2e1da;
+  --rose-petal: #d9b2a8;
+
+  /* Colour — Neem world */
+  --neem-ink: #4a5636;
+  --neem-sage: #e4e6d5;
+  --neem-leaf: #a7ae86;
+  --neem-deep: #2e3923;
+
+  /* Scroll-driven "climate" (animated by ClimateShift) */
+  --climate: var(--paper);
+
+  /* Typography */
+  --font-display: 'Instrument Serif', 'Times New Roman', serif;
+  --font-sans: 'Instrument Sans Variable', 'Instrument Sans', system-ui, sans-serif;
+
+  --fs-display-xxl: clamp(3.6rem, 13vw, 12.5rem);
+  --fs-display-l: clamp(2.75rem, 7vw, 6.5rem);
+  --fs-display-m: clamp(2.1rem, 4.4vw, 4rem);
+  --fs-h3: clamp(1.75rem, 3vw, 2.75rem);
+  --fs-body-l: clamp(1.0625rem, 1.2vw, 1.1875rem);
+  --fs-body: 1rem;
+  --fs-label: 0.75rem;
+  --fs-button: 0.8125rem;
+
+  --tracking-label: 0.16em;
+  --tracking-button: 0.14em;
+  --tracking-display: -0.02em;
+
+  /* Spacing (spacious scale) */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+  --space-9: 96px;
+  --space-10: 128px;
+  --space-11: 192px;
+  --section-pad: clamp(96px, 14vh, 192px);
+  --gutter: clamp(16px, 4vw, 56px);
+
+  /* Radius */
+  --radius-none: 0;
+  --radius-bar: 28px; /* the soap-bar silhouette */
+  --radius-pill: 999px;
+
+  /* Elevation — used sparingly */
+  --shadow-bar: 0 40px 60px -30px rgb(59 42 34 / 0.35);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 180ms;
+  --dur-base: 320ms;
+  --dur-slow: 700ms;
+}
