@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#F6F1E9" />
+    <meta name="color-scheme" content="light" />
+    <title>HAB — Botanical Soap</title>
+    <script>
+      // Desktop entrance hold: hide the hero (via CSS) until its intro animation takes
+      // over, so the prerendered final state doesn't flash first. Touch devices and
+      // reduced motion get the prerendered hero immediately. Fails open after 3s.
+      (function () {
+        var d = document.documentElement;
+        try {
+          if (matchMedia('(pointer: fine) and (prefers-reduced-motion: no-preference)').matches) {
+            d.classList.add('intro-pending');
+            setTimeout(function () { d.classList.remove('intro-pending'); }, 3000);
+          }
+        } catch (e) {}
+      })();
+    </script>
+    <meta
+      name="description"
+      content="HAB — thoughtfully crafted botanical soaps, inspired by nature and made for everyday moments. Handmade HAB Rose and HAB Neem."
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+
+    <!-- Social sharing. Replace with an absolute URL (https://your-domain/...) once a domain exists. -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="HAB" />
+    <meta property="og:title" content="HAB — Return to the ritual" />
+    <meta property="og:description" content="Handmade botanical soaps: HAB Rose with real paneer rose petals, HAB Neem with real neem leaves." />
+    <meta property="og:image" content="/images/campaign/hab-campaign-1440.avif" />
+    <meta property="og:image:alt" content="HAB Rose and HAB Neem soap bars on a travertine plinth." />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <!-- LCP: start fetching the hero bar before the JS bundle renders it. -->
+    <link
+      rel="preload"
+      as="image"
+      type="image/avif"
+      fetchpriority="high"
+      imagesrcset="/images/products/hab-rose-480.avif 480w, /images/products/hab-rose-960.avif 960w, /images/products/hab-rose-1136.avif 1136w"
+      imagesizes="(min-width: 1024px) 30vw, 84vw"
+    />
+  </head>
+  <body>
+    <noscript>
+      <p style="position: fixed; inset: auto 16px 16px 16px; z-index: 60; margin: 0; padding: 12px 16px; border-radius: 16px; background: #1f1c1a; color: #f6f1e9; font: 14px/1.5 system-ui, sans-serif">
+        You’re seeing HAB without JavaScript. The bag, product details and animations need it enabled.
+      </p>
+    </noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
